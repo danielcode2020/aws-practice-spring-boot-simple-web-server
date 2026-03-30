@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: simple-web-server
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
